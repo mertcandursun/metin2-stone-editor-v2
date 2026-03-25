@@ -1,0 +1,72 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 26px;
+  height: 60px;
+  background: rgba(5,5,10,0.97);
+  backdrop-filter: blur(10px);
+  flex-shrink: 0;
+}
+
+.topbarLeft {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.topbarIcon {
+  font-size: 24px;
+  filter: drop-shadow(0 0 12px rgba(200,140,30,0.6));
+}
+
+.topbarTitle {
+  font-size: 15px;
+  font-weight: 900;
+  letter-spacing: 5px;
+  color: var(--gold-bright);
+}
+
+.topbarSub {
+  font-family: 'Crimson Text', serif;
+  font-style: italic;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--gold-dim);
+  margin-top: 2px;
+}
+
+.backBtn {
+  background: rgba(100,70,15,0.2);
+  color: var(--gold);
+  border: 1px solid var(--gold-border);
+  border-radius: 4px;
+  padding: 8px 20px;
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.backBtn:hover {
+  background: rgba(100,70,15,0.4);
+  border-color: var(--gold-dim);
+}
+
+.divider {
+  height: 1px;
+  background: var(--gold-border);
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+  overflow: hidden;
+}
